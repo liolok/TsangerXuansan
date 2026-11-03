@@ -143,7 +143,7 @@ local deathPossibleEnds = {
   STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_ROBOT,
 }
 
-GLOBAL.Networking_DeathAnnouncement = function(message, colour, ...)
+GLOBAL.Networking_DeathAnnouncement = function(message, color, ...)
   if deathSeparator then
     local k, l = message:find(deathSeparator)
     if k and l then
